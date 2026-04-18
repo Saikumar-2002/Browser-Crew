@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Jenkins",
+    "role": "Director",
+    "rating": 4.9,
+    "location": "Los Angeles, CA",
+    "bio": "Award-winning director with over 10 years of experience in feature films and high-end commercials. Specializes in visual storytelling and character-driven narratives.",
+    "price": 1500,
+    "profileImage": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200",
+    "skills": ["Cinematography", "Storyboarding", "Cast Management"],
+    "verified": true
+  },
+  {
+    "id": 2,
+    "name": "David Chen",
+    "role": "Director of Photography",
+    "rating": 4.7,
+    "location": "New York, NY",
+    "bio": "DOP focused on innovative lighting techniques and anamorphic compositions. Worked on multiple Sundance selections.",
+    "price": 1200,
+    "profileImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200",
+    "skills": ["Arri Alexa", "Lighting Design", "Color Grading"],
+    "verified": true
+  },
+  {
+    "id": 3,
+    "name": "Elena Rodriguez",
+    "role": "Assistant Director",
+    "rating": 4.8,
+    "location": "Austin, TX",
+    "bio": "Highly organized 1st AD known for keeping complex sets on schedule. Expert in Movie Magic Scheduling.",
+    "price": 800,
+    "profileImage": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=200",
+    "skills": ["Scheduling", "Safety Coordination", "Logistics"],
+    "verified": true
+  },
+  {
+    "id": 4,
+    "name": "Marcus Thorne",
+    "role": "Editor",
+    "rating": 4.6,
+    "location": "London, UK",
+    "bio": "Narrative editor with a background in music videos. Fluent in Premiere Pro and DaVinci Resolve.",
+    "price": 950,
+    "profileImage": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=200",
+    "skills": ["Sound Design", "Visual Effects", "Multi-cam"],
+    "verified": true
+  },
+  {
+    "id": 5,
+    "name": "Aisha Khan",
+    "role": "Director",
+    "rating": 4.5,
+    "location": "Mumbai, IN",
+    "bio": "Specializes in documentary filmmaking and social impact stories. Passionate about capturing raw human emotion.",
+    "price": 1100,
+    "profileImage": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=200",
+    "skills": ["Interviewing", "Field Production", "Guerilla Filmmaking"],
+    "verified": true
+  },
+  {
+    "id": 6,
+    "name": "John Smith",
+    "role": "Assistant Director",
+    "rating": 4.2,
+    "location": "Toronto, CA",
+    "bio": "Experienced 2nd AD with a focus on background management and daily call sheets.",
+    "price": 650,
+    "profileImage": "https://images.unsplash.com/photo-1599566150163-29194dcaad36?auto=format&fit=crop&q=80&w=200",
+    "skills": ["Paperwork", "Background Casting", "Production Support"],
+    "verified": false
+  }
+]
